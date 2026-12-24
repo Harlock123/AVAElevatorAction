@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAElevatorAction's icon: a high-rise cut open at night, floors stacked down a lift shaft with the lift car
+       on its cable halfway down, and a red door (where the secret papers are) on the floor beside it. Original
+       art. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing it.
+       AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101838"/>
+      <stop offset="1" stop-color="#2a3a6a"/>
+    </linearGradient>
+    <linearGradient id="car" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd84a"/>
+      <stop offset="1" stop-color="#d8a020"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="256" height="256" fill="url(#sky)"/>
+    <g fill="#e8e8ff"><circle cx="40" cy="44" r="3"/><circle cx="214" cy="36" r="3"/><circle cx="196" cy="70" r="2"/><circle cx="60" cy="80" r="2"/></g>
+    <!-- the building: walls, floors, the shaft in the middle -->
+    <rect x="36" y="56" width="184" height="210" fill="#8a8aa0" stroke="#14142a" stroke-width="5"/>
+    <rect x="36" y="44" width="184" height="16" fill="#5a5a74" stroke="#14142a" stroke-width="5"/>
+    <rect x="108" y="60" width="44" height="210" fill="#24243a"/>
+    <g stroke="#14142a" stroke-width="7">
+      <path d="M36 118 H108 M152 118 H220 M36 180 H108 M152 180 H220 M36 242 H108 M152 242 H220"/>
+    </g>
+    <!-- windows on the upper floor -->
+    <g fill="#ffe89a" stroke="#14142a" stroke-width="3">
+      <rect x="50" y="76" width="20" height="26"/><rect x="78" y="76" width="20" height="26"/>
+      <rect x="162" y="76" width="20" height="26"/><rect x="190" y="76" width="20" height="26"/>
+    </g>
+    <!-- the red door and a blue one on the middle floor -->
+    <rect x="56" y="130" width="32" height="47" fill="#e03a3a" stroke="#14142a" stroke-width="5"/>
+    <circle cx="81" cy="155" r="3" fill="#14142a"/>
+    <rect x="172" y="130" width="32" height="47" fill="#3a6ae0" stroke="#14142a" stroke-width="5"/>
+    <circle cx="179" cy="155" r="3" fill="#14142a"/>
+    <!-- the lift: cable and car, with arrows -->
+    <path d="M130 60 V128" stroke="#c8c8d8" stroke-width="4"/>
+    <rect x="112" y="128" width="36" height="50" fill="url(#car)" stroke="#14142a" stroke-width="5"/>
+    <path d="M130 136 L138 146 H122 Z M130 170 L138 160 H122 Z" fill="#14142a"/>
+    <!-- the lower floors -->
+    <g fill="#6a6a84" stroke="#14142a" stroke-width="3">
+      <rect x="50" y="196" width="20" height="26"/><rect x="78" y="196" width="20" height="26"/>
+      <rect x="162" y="196" width="20" height="26"/><rect x="190" y="196" width="20" height="26"/>
+    </g>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#14142a" stroke-opacity="0.8" stroke-width="5"/>
+</svg>
